@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duck Rider Tours | 2009 Archive Restoration</title>
+<link rel="stylesheet" href="App_Themes/DuckRiders/Quack.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#99ccff;color:#202020;font-family:Tahoma,Arial,sans-serif}
+#pageWrapper{width:min(900px,100%);margin:auto}#titleWrapper{width:100%;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+#headWrapper{width:100%;height:auto;overflow:hidden}#headWrapper img{display:block;width:100%;height:auto}
+#menuWrapper,#contentWrapper{width:min(800px,100%);margin:auto;background:#fff;border-left:5px solid #993399;border-right:5px solid #993399}
+#menuWrapper{padding:12px;display:flex;gap:14px;flex-wrap:wrap}#contentWrapper{border-bottom:5px solid #993399;padding:24px}
+#footWrapper{width:min(800px,100%);margin:30px auto;padding:14px;background:#fff}
+a{color:#71327a}h1{font-size:28px}.note{background:#fff3d6;padding:14px;border-left:4px solid #993399} .photos{max-width:100%;height:auto}
+@media(max-width:600px){#contentWrapper{padding:15px}#menuWrapper{font-size:14px}h1{font-size:24px}}
+</style></head><body><div id="pageWrapper">
+<div id="titleWrapper"><strong>Duck Rider Tours</strong><span>The "Best Excursion in the Metroplex".</span></div>
+<div id="headWrapper"><img id="duckHeader" src="gfx/headers/head_7.gif" alt="Original Duck Riders 2009 rotating header" width="900" height="150"></div>
+<nav id="menuWrapper"><a href="../">Jim's Lab</a><a href="https://web.archive.org/web/20090227143804/http://duckriders.com/">Original 2009 homepage</a><a href="https://web.archive.org/web/20090309061818/http://www.duckriders.com/testomonies.aspx">Testimonials</a><a href="https://www.youtube.com/watch?v=VIA1twUNqBg">Fox 4 News video</a></nav>
+<main id="contentWrapper"><h1>Welcome aboard Duck Riders!</h1>
+<p>Amphibious duck tours on Lake Grapevine, Texas, with departures historically advertised from Gaylord Texan Resort, Grapevine Mills Mall, and Great Wolf Lodge.</p>
+<p class="note"><strong>Historical restoration:</strong> Original 2009 graphics and Quack.css, presented in a modern static page. Tours, prices, reservations, and contact details are historical and are not active services.</p>
+<p>The original header's twelve variations are shown at unpredictable intervals. Catch the Duck Rider, click me if you can!</p>
+<img class="photos" src="gfx/entering.gif" alt="Historic Duck Riders artwork" onerror="this.style.display='none'">
+<p><a href="https://web.archive.org/web/20090227143804/http://duckriders.com/">Explore the archived original website</a></p></main>
+<footer id="footWrapper">Grapevine Excursions Â· (817) 421-DUCK (3825) Â· Â© 2009 Vallilee Holdings, Inc. <br>Restoration hosted by Jim Vallilee.</footer>
+</div><script>
+(function(){const el=document.getElementById('duckHeader');let last=7;function change(){let n=Math.floor(Math.random()*11)+1;if(n>=last)n++;const im=new Image();im.onload=()=>{el.src=im.src;last=n};im.src='gfx/headers/head_'+n+'.gif';setTimeout(change,3500+Math.random()*6500)}setTimeout(change,4500)})();
+</script></body></html>

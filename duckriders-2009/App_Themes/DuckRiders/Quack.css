@@ -1,0 +1,98 @@
+body
+{
+	margin-left:auto;
+	margin-right:auto;
+	font-size:10pt;
+	font-family:Tahoma;
+	background-color:#99ccff;
+}
+body_got_back
+{
+	margin-left:auto;
+	margin-right:auto;
+	font-size:10pt;
+	font-family:Tahoma;
+	background-color:#99ccff;
+	background-position:right;
+	background-repeat:no-repeat;
+	background-image:url(_images/duckriders_washout_med.gif);
+}
+div#pageWrapper
+{
+	margin-left:auto;
+	margin-right:auto;
+    width: 900px;
+}
+div#titleWrapper
+{
+    width: 800px;
+}
+div#headWrapper
+{
+    width: 900px;
+	height: 150px;
+	overflow:hidden;
+}
+div#menuWrapper
+{
+	margin-left:auto;
+	margin-right:auto;
+	background-color:white;
+    width: 800px;
+    border-left: solid 5px #993399;
+    border-right: solid 5px #993399;
+	font-size:16pt;
+	font-family:Tahoma;
+}
+div#contentWrapper
+{
+	margin-left:auto;
+	margin-right:auto;
+	background-color:white;
+    width: 800px;
+    border-left: solid 5px #993399;
+    border-right: solid 5px #993399;
+    border-bottom: solid 5px #993399;
+	text-align:left;
+	font-size:12pt;
+	font-family:Tahoma;
+}
+div#footWrapper
+{
+	margin-left:auto;
+	margin-right:auto;
+	background-color:white;
+    padding-left:10px;
+	margin-top: 50px;
+	text-align:left;
+	font-size:10pt;
+	font-family:Tahoma;
+
+}
+.title
+{
+	font-size:18pt;
+	font-family:Tahoma;
+}
+.content
+{
+	text-align:left;
+	padding:20px;
+	font-size:12pt;
+	font-family:Tahoma;
+}
+.logoback
+{
+	background-position:right;
+	background-repeat:no-repeat;
+	background-color:Silver;
+	background-image:url(_images/duckriders_washout_med.gif);
+}
+
+.BannerColumn {background-color:#000000}
+.Banner {border:0; padding:0; height:8px; margin-top:0px; color:#ffffff; filter:progid:DXImageTransform.Microsoft.Gradient(GradientType=1,StartColorStr='#1c5280',EndColorStr='#FFFFFF');}
+.BannerTextCompany {font:bold; font-size:18pt; color:#cecece; font-family:Tahoma; height:0px; margin-top:0; margin-left:8px; margin-bottom:0; padding:0px; white-space:nowrap; filter:progid:DXImageTransform.Microsoft.dropshadow(OffX=2,OffY=2,Color='black',Positive='true');}
+.BannerTextApplication {font:bold; font-size:18pt; font-family:Tahoma; height:0px; margin-top:0; margin-left:8px; margin-bottom:0; padding:0px; white-space:nowrap; filter:progid:DXImageTransform.Microsoft.dropshadow(OffX=2,OffY=2,Color='black',Positive='true');}
+.BannerText {font:bold; font-size:18pt; font-family:Tahoma; height:0px; margin-top:0; margin-left:8px; margin-bottom:0; padding:0px; filter:progid:DXImageTransform.Microsoft.dropshadow(OffX=2,OffY=2,Color='black',Positive='true');}
+.BannerSubhead {border:0; padding:0; height:16px; margin-top:0px; margin-left:10px; color:#ffffff; filter:progid:DXImageTransform.Microsoft.Gradient(GradientType=1,StartColorStr='#4B3E1A',EndColorStr='#FFFFFF');}
+.BannerSubheadText {font:bold; height:11px; font-size:11px; font-family:Tahoma; margin-top:1; margin-left:10; filter:progid:DXImageTransform.Microsoft.dropshadow(OffX=2,OffY=2,Color='black',Positive='true');}
